@@ -3,7 +3,7 @@
 banner:
   enable: true
   bg_image: "images/home-banner.jpg"
-  bg_overlay: false
+  bg_overlay: true
   title: "Beyond the Message"
   content: "Communications for the decisions of today and the challenges of tomorrow."
   button:
