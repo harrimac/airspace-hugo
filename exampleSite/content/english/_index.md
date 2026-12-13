@@ -2,8 +2,8 @@
 ############################### Banner ##############################
 banner:
   enable: true
-  bg_image: "home-banner.jpg"
-  bg_overlay: true
+  bg_image: "images/home-banner.jpg"
+  bg_overlay: false
   title: "Beyond the Message"
   content: "Communications for the decisions of today and the challenges of tomorrow."
   button:
